@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.flag-box {
+    margin: 20px;
+}
+
+.flag {
+    width: 300px;
+    height: 180px;
+    border: 1px solid black;
+    position: relative;
+}
+
+/* Bangladesh */
+.bangladesh {
+    background: rgb(3, 116, 3);
+}
+
+.bangladesh .circle {
+    width: 90px;
+    height: 90px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 45px;
+    left: 110px;
+}
+
+/* Japan */
+.japan {
+    background: white;
+}
+
+.japan .circle {
+    width: 90px;
+    height: 90px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 45px;
+    left: 105px;
+}
+
+/* Germany */
+.germany .black {
+    background: black;
+    height: 60px;
+}
+
+.germany .red {
+    background: red;
+    height: 60px;
+}
+
+.germany .yellow {
+    background: gold;
+    height: 60px;
+}
+
+/* France */
+.france {
+    display: flex;
+}
+
+.france .blue {
+    background: blue;
+    width: 100px;
+}
+
+.france .white {
+    background: white;
+    width: 100px;
+}
+
+.france .red {
+    background: red;
+    width: 100px;
+}
+
+/* Italy */
+.italy {
+    display: flex;
+}
+
+.italy .green {
+    background: green;
+    width: 100px;
+}
+
+.italy .white {
+    background: white;
+    width: 100px;
+}
+
+.italy .red {
+    background: red;
+    width: 100px;
+}
